@@ -5,6 +5,8 @@
 
 - [Creativity and technology - Paris College of Art - 2026](https://sites.google.com/view/workshop-cables-gl-pca/accueil)
 
+- [Design numérique - Ensaama / Olivier de Serres - 2026](https://sites.google.com/view/workshopdesigninteractifensaam/accueil)
+
 - [Théories critiques et nouvelles expériences du réel - Excelia - 2026](https://sites.google.com/view/thoriescritiquesetnouvellesexp/accueil)
 
 - [Médias numériques et nouvelles formes de narration - Excelia - 2026](https://sites.google.com/view/nouvellesformesdenarration/accueil?read_current=1)
@@ -12,8 +14,6 @@
 - [Technique: réalité augmentée - Esdac Paris - 2025](https://www.raphaelisdant.com/enseignements/technique-réalité-augmentée-esdac/)
 
 - [XR, AI & Social Media - Excelia - 2024 EN](https://www.raphaelisdant.com/enseignements/xr-ai-social-media-excelia-en/)
-
-- [Design numérique - Ensaama / Olivier de Serres - 2025](https://www.raphaelisdant.com/enseignements/workshop-ensaama-paris-2025/)
 
 - [Université de La Rochelle - 2025](https://www.raphaelisdant.com/enseignements/universit%C3%A9-la-rochelle/)
 
